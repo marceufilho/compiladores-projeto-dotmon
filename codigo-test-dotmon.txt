@@ -1,0 +1,12 @@
+Start {
+    Baby nivel = 10;
+    Moji nome = "Agumon";
+
+    Evo (nivel > 10) {
+        Show("Nivel alto");
+    } AltEvo (nivel == 10) {
+        Show(nome);
+    } FailEvo {
+        Show("Nivel baixo");
+    }
+} Finish
